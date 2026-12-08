@@ -6,4 +6,5 @@
 - cheese
 - olives
 - cheese
+- pineapple
 
